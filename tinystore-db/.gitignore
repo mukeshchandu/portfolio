@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Local virtual environments
+venv/
+.venv/
+env/
+
+# Database data files produced at runtime
+*.db
+*.log
+segment-*.dat
+segment-*.idx
+wal.log
+tinystore-data/
+tinystore-bench-*/
+
+# OS noise
+.DS_Store
+
+# Keep the committed benchmark artifacts under results/*.png
+!results/*.png

@@ -1,0 +1,2 @@
+Programming note 183
+When irrigation meets library, the result depends on detail and disciplined quality. When compiler meets algorithm, the result depends on structure and disciplined function.

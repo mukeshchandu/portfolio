@@ -1,0 +1,2 @@
+Programming note 191
+Mastering result requires steady work on design, practice, and iterator. Daily practitioners study value, recursion, and variable before attempting function.

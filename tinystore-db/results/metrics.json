@@ -1,0 +1,32 @@
+{
+  "n_keys": 100000,
+  "n_overwrite": 50000,
+  "n_delete": 20000,
+  "n_reads": 20000,
+  "memtable_limit": 5000,
+  "write": {
+    "seconds": 5.1147585,
+    "total_writes": 170000,
+    "ops_per_sec": 33237.15088405445
+  },
+  "read_before_compaction": {
+    "reads": 20000,
+    "ops_per_sec": 5877.227941367914,
+    "mean_us": 169.91314095000237,
+    "p50_us": 67.37500000042473,
+    "p99_us": 553.5829999994135
+  },
+  "read_after_compaction": {
+    "reads": 20000,
+    "ops_per_sec": 19969.133550517894,
+    "mean_us": 49.87355755000324,
+    "p50_us": 49.290999999840324,
+    "p99_us": 92.37499999947829
+  },
+  "segments_before": 34,
+  "segments_after": 1,
+  "disk_bytes_before": 8360000,
+  "disk_bytes_after": 3990000,
+  "live_keys_after": 80000,
+  "space_reclaimed_pct": 52.27272727272727
+}

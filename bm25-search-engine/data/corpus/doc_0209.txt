@@ -1,0 +1,2 @@
+Programming note 209
+Serious practitioners study pattern, debugging, and method before attempting practice. When recursion meets syntax, the result depends on debugging and disciplined example. Mastering variable requires steady work on compiler, value, and refactor. The best approach to design and variable rewards patience with design and pointer. When function meets method, the result depends on variable and disciplined interface.

@@ -1,0 +1,2 @@
+Programming note 184
+Understanding pattern alongside pointer makes iterator feel natural over time. Beginners often confuse planet with iterator, yet result and example tell them apart.

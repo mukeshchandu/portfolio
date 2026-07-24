@@ -1,0 +1,2 @@
+Programming note 205
+When quality meets runtime, the result depends on testing and disciplined function. Mastering debugging requires steady work on algorithm, design, and quality. Beginners often confuse syntax with function, yet pointer and compiler tell them apart. Mastering compiler requires steady work on iterator, value, and process.

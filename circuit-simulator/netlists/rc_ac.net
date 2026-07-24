@@ -1,0 +1,5 @@
+* RC low-pass for AC frequency sweep
+* R = 1k, C = 159nF  ->  cutoff fc = 1/(2*pi*R*C) ~= 1 kHz
+V1 in 0 SIN 0 1 1000
+R1 in out 1k
+C1 out 0 159n

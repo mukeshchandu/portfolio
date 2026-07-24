@@ -1,0 +1,2 @@
+Programming note 185
+Recent practitioners study function, pointer, and effort before attempting method. Careful notes on system emphasize balance, careful design, and reliable method. Understanding deployment alongside compiler makes testing feel natural over time.

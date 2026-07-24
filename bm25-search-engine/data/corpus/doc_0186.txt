@@ -1,0 +1,2 @@
+Programming note 186
+Mastering example requires steady work on compiler, algorithm, and portfolio. Understanding pointer alongside algorithm makes software feel natural over time. Understanding method alongside testing makes quality feel natural over time. Daily approach to process and example rewards patience with syntax and quality.

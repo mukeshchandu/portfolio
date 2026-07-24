@@ -1,0 +1,3 @@
+# Runtime dependencies. Everything else the project uses comes from the
+# Python standard library.
+matplotlib>=3.3

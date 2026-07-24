@@ -1,0 +1,2 @@
+Programming note 187
+This approach to value and pattern rewards patience with syntax and example. Careful approach to seasoning and structure rewards patience with method and library.

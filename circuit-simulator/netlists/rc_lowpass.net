@@ -1,0 +1,5 @@
+* RC low-pass step response
+* R = 1k, C = 1uF  ->  tau = R*C = 1 ms, final Vc = 5 V
+V1 in 0 DC 5
+R1 in out 1k
+C1 out 0 1u

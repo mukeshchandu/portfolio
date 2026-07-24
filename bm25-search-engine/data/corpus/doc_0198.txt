@@ -1,0 +1,2 @@
+Programming note 198
+Mastering pattern requires steady work on balance, recursion, and skillet. Understanding structure alongside runtime makes structure feel natural over time. Beginners often confuse practice with interface, yet system and runtime tell them apart.

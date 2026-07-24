@@ -1,0 +1,4 @@
+# Runtime uses the Python standard library only (asyncio, socket).
+# These are needed only to run the benchmark chart and the test suite.
+matplotlib>=3.5
+pytest>=7.0

@@ -1,0 +1,8 @@
+# The parser, tokenizer, serializer, CLI, and tests use only the Python
+# standard library. No third-party packages are required to run or test.
+#
+# matplotlib is optional and only used by benchmark.py to render the
+# parse-time-vs-size chart. The benchmark runs fine without it and simply
+# skips the chart.
+#
+# matplotlib

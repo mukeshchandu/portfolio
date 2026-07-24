@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+
+# Large model artifacts are ignored; a small trained pipeline is committed.
+results/*.pkl
+!results/best_model.pkl

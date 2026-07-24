@@ -1,0 +1,2 @@
+Programming note 182
+When iterator meets syntax, the result depends on system and disciplined practice. Beginners often confuse memory with iterator, yet syntax and quality tell them apart.

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+
+# Ignore large model checkpoints, but the small committed CartPole model is
+# force-added so the repo stays self-contained.
+*.pt
+!results/cartpole_dqn.pt

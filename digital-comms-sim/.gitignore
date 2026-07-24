@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+
+# Keep generated result images (committed on purpose):
+#   results/*.png
+# Ignore any stray results other than png and the markdown summary.

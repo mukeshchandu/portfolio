@@ -1,0 +1,3 @@
+# The TinyStore engine, CLI and tests use the Python standard library only.
+# matplotlib is required solely to render the benchmark chart in benchmark.py.
+matplotlib>=3.3

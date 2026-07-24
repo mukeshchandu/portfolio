@@ -1,0 +1,6 @@
+# This project runs on the Python 3.9 standard library only.
+# There are no third-party runtime or test dependencies.
+#
+# matplotlib is optional and only needed if you want to regenerate the
+# optional summary chart. Uncomment the line below to install it.
+# matplotlib>=3.5

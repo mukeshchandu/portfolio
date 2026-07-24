@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+env/
+.DS_Store
+*.egg-info/
+.idea/
+.vscode/
+
+# Keep the generated benchmark chart in the repo, ignore other stray images.
+results/*
+!results/benchmark.png
+!results/results.md
